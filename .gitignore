@@ -1,0 +1,6 @@
+.vscode
+__pycache__
+*.log
+Data
+Week2.ipynb
+test.ipynb
